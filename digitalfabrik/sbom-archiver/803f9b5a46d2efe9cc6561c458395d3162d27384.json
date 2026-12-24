@@ -1,0 +1,114 @@
+{
+  "sbom": {
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "com.github.digitalfabrik/sbom-archiver",
+    "documentNamespace": "https://spdx.org/spdxdocs/protobom/9cb5f152-8386-4736-af99-919a8eb791e4",
+    "comment": "Exact versions could not be resolved for some packages. For more information: https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph#dependencies-included.",
+    "creationInfo": {
+      "creators": [
+        "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
+        "Tool: GitHub.com-Dependency-Graph"
+      ],
+      "created": "2026-12-24T11:13:58Z"
+    },
+    "packages": [
+      {
+        "name": "flask",
+        "SPDXID": "SPDXRef-pypi-flask-7f5294",
+        "downloadLocation": "NOASSERTION",
+        "filesAnalyzed": false,
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:pypi/flask"
+          }
+        ]
+      },
+      {
+        "name": "requests",
+        "SPDXID": "SPDXRef-pypi-requests-260d9d",
+        "downloadLocation": "NOASSERTION",
+        "filesAnalyzed": false,
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:pypi/requests"
+          }
+        ]
+      },
+      {
+        "name": "gitpython",
+        "SPDXID": "SPDXRef-pypi-gitpython-a12297",
+        "downloadLocation": "NOASSERTION",
+        "filesAnalyzed": false,
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:pypi/gitpython"
+          }
+        ]
+      },
+      {
+        "name": "actions/checkout",
+        "SPDXID": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+        "versionInfo": "4.*.*",
+        "downloadLocation": "NOASSERTION",
+        "filesAnalyzed": false,
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:githubactions/actions/checkout@4.%2A.%2A"
+          }
+        ]
+      },
+      {
+        "name": "com.github.digitalfabrik/sbom-archiver",
+        "SPDXID": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "versionInfo": "main",
+        "downloadLocation": "git+https://github.com/digitalfabrik/sbom-archiver",
+        "filesAnalyzed": false,
+        "licenseDeclared": "MIT",
+        "externalRefs": [
+          {
+            "referenceCategory": "PACKAGE-MANAGER",
+            "referenceType": "purl",
+            "referenceLocator": "pkg:github/digitalfabrik/sbom-archiver@main"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "spdxElementId": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "relatedSpdxElement": "SPDXRef-pypi-flask-7f5294",
+        "relationshipType": "DEPENDS_ON"
+      },
+      {
+        "spdxElementId": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "relatedSpdxElement": "SPDXRef-pypi-requests-260d9d",
+        "relationshipType": "DEPENDS_ON"
+      },
+      {
+        "spdxElementId": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "relatedSpdxElement": "SPDXRef-pypi-gitpython-a12297",
+        "relationshipType": "DEPENDS_ON"
+      },
+      {
+        "spdxElementId": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "relatedSpdxElement": "SPDXRef-githubactions-actions-checkout-4..-bfd09a",
+        "relationshipType": "DEPENDS_ON"
+      },
+      {
+        "spdxElementId": "SPDXRef-DOCUMENT",
+        "relatedSpdxElement": "SPDXRef-github-digitalfabrik-sbom-archiver-main-8d7b6c",
+        "relationshipType": "DESCRIBES"
+      }
+    ]
+  }
+}
